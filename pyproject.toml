@@ -9,18 +9,18 @@ description = "Native Qt Quick image-tagging reviewer for Exif Turbo MCP and Oll
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "PySide6==6.12.0",
+    "PySide6==6.12.1",
     "mcp==2.3.0",
-    "httpx==0.28.1",
-    "pydantic==2.14.1",
+    "httpx==0.29.0",
+    "pydantic==2.14.4",
     "python-dotenv==1.2.4",
     "jsonschema==4.26.0",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "pytest==9.1.1",
-    "pytest-asyncio==1.4.0",
+    "pytest==9.2.0",
+    "pytest-asyncio==1.5.0",
     "pytest-cov>=6,<8",
     "ruff>=0.14,<1",
     "build>=1.3,<2",
